@@ -1,0 +1,1 @@
+The discord bot will commit each user's messages to the firestore database. On upload, we will use reactive cloud functions with the firestore to send the messages to a sentiment analysis service, and store the result under that user
